@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c6bpwcv75jjdp"]
+
+[ext_resource type="Texture2D" uid="uid://dohsy5fmxxsy8" path="res://flappy_assets/textures/bird.png" id="1_5kiuu"]
+
+[node name="Game" type="Node2D" unique_id=1755134169]
+
+[node name="Bird" type="Sprite2D" parent="." unique_id=822897702]
+texture_filter = 1
+position = Vector2(-109, -62)
+texture = ExtResource("1_5kiuu")
