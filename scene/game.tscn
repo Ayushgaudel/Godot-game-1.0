@@ -1,10 +1,17 @@
 [gd_scene format=3 uid="uid://c6bpwcv75jjdp"]
 
-[ext_resource type="Texture2D" uid="uid://dohsy5fmxxsy8" path="res://flappy_assets/textures/bird.png" id="1_5kiuu"]
+[ext_resource type="Texture2D" uid="uid://c4666wet63iab" path="res://flappy_assets/textures/background.png" id="1_dbls1"]
+[ext_resource type="PackedScene" uid="uid://dp07sl4gefcbx" path="res://scene/player.tscn" id="2_33cqm"]
 
 [node name="Game" type="Node2D" unique_id=1755134169]
 
-[node name="Bird" type="Sprite2D" parent="." unique_id=822897702]
-texture_filter = 1
-position = Vector2(-109, -62)
-texture = ExtResource("1_5kiuu")
+[node name="background" type="Sprite2D" parent="." unique_id=1233933133]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1803449053]
+position = Vector2(-2, 2)
+texture = ExtResource("1_dbls1")
+centered = false
+metadata/_edit_lock_ = true
+
+[node name="player" parent="." unique_id=1458590673 instance=ExtResource("2_33cqm")]
+position = Vector2(75, 418)
