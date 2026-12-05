@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b8t1cn7xynt4j"]
+
+[ext_resource type="Script" uid="uid://dtou26pma0pl1" path="res://scripts/ground.gd" id="1_oqcwv"]
+[ext_resource type="Texture2D" uid="uid://c6yykg6i6n1rs" path="res://flappy_assets/textures/ground.png" id="2_6a60p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wlb43"]
+size = Vector2(505, 164)
+
+[node name="ground" type="StaticBody2D" unique_id=1307111645]
+script = ExtResource("1_oqcwv")
+metadata/_edit_horizontal_guides_ = [-9.0]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1917198001]
+root_node = NodePath("../CollisionShape2D")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1849979877]
+position = Vector2(0, -2)
+texture = ExtResource("2_6a60p")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1075287891]
+position = Vector2(251.5, 84)
+shape = SubResource("RectangleShape2D_wlb43")
