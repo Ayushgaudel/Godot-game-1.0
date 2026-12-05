@@ -1,6 +1,13 @@
 extends RigidBody2D
 class_name Player
+
+signal game_started
+
+
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
+
+
+
 
 var started := false
 var flap_force := -340.0
@@ -42,7 +49,7 @@ func start_game() -> void:
 	started = true
 	
 	gravity_scale = 1.0
-	
+	game_started.emit()
 	
 func flap() -> void:
 	

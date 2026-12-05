@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://rtnu2wdsdrhr"]
+
+[ext_resource type="Script" uid="uid://blghkrhuejf0o" path="res://scripts/obstaclespawner.gd" id="1_saty6"]
+
+[node name="obstaclespawner" type="Node2D" unique_id=88509944]
+script = ExtResource("1_saty6")
+
+[node name="Spawntimer" type="Timer" parent="." unique_id=1879798749]
+wait_time = 1.509
+
+[connection signal="timeout" from="Spawntimer" to="." method="_on_spawntimer_timeout"]

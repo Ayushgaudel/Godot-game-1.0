@@ -4,10 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://dq1vy50pb0vfu" path="res://Flappy Bird Assets/Tiles/Style 4/PipeStyle4.png" id="2_25435"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wlb43"]
-size = Vector2(243, 3224.5)
+size = Vector2(161.25, 3221.625)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8o6yl"]
-size = Vector2(242, 413)
+size = Vector2(166, 434.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wax55"]
 size = Vector2(20, 256)
@@ -21,30 +21,30 @@ disabled = true
 [node name="pipetop" type="Area2D" parent="." unique_id=603014590]
 
 [node name="Sprite2D" type="Sprite2D" parent="pipetop" unique_id=1166184050]
-position = Vector2(-3, -522.00006)
-scale = Vector2(1.8984687, 4.30275)
+position = Vector2(0, -546)
+scale = Vector2(1.2441484, 4.4534593)
 texture = ExtResource("2_25435")
 flip_v = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pipetop" unique_id=2144291820]
-position = Vector2(-1, -1927)
+position = Vector2(-1, -1938)
 shape = SubResource("RectangleShape2D_wlb43")
 
 [node name="pipebottom" type="Area2D" parent="." unique_id=1581250267]
 
 [node name="Sprite2D" type="Sprite2D" parent="pipebottom" unique_id=1704317957]
-position = Vector2(-0.99999964, 167)
-scale = Vector2(1.8437501, 4.2220063)
+position = Vector2(0, 159)
+scale = Vector2(1.2382813, 4.513835)
 texture = ExtResource("2_25435")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="pipebottom" unique_id=1602608568]
-position = Vector2(-4, 166.5)
+position = Vector2(3, 156)
 shape = SubResource("RectangleShape2D_8o6yl")
 
 [node name="scorearea" type="Area2D" parent="." unique_id=541675453]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="scorearea" unique_id=484020090]
-position = Vector2(88, -175)
+position = Vector2(78, -194)
 shape = SubResource("RectangleShape2D_wax55")
 
 [connection signal="body_entered" from="pipetop" to="." method="_on_pipe_body_entered"]
