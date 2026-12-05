@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://jfdoca5uf0g3"]
+
+[ext_resource type="Script" uid="uid://bqwsaty6uq8jo" path="res://scripts/hud.gd" id="1_s3k51"]
+[ext_resource type="FontFile" uid="uid://bffkpg7xj748j" path="res://flappy_assets/fonts/flappyfont.TTF" id="2_o8u2p"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_s3k51"]
+font = ExtResource("2_o8u2p")
+font_size = 48
+outline_size = 12
+outline_color = Color(0, 0, 0, 1)
+
+[node name="HUD" type="CanvasLayer" unique_id=714178294]
+script = ExtResource("1_s3k51")
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=493136452]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 100.0
+grow_horizontal = 2
+text = "999"
+label_settings = SubResource("LabelSettings_s3k51")
+horizontal_alignment = 1
+vertical_alignment = 1

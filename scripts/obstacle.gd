@@ -22,7 +22,7 @@ func _on_pipebottom_body_entered(body: Node2D) -> void:
 
 func _on_scorearea_body_entered(body: Node2D) -> void:
 	if body is Player:
-		print("Player scored!")
+		body.score_point()
 		
 		
 func stop() -> void:

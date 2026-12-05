@@ -5,9 +5,12 @@
 [ext_resource type="PackedScene" uid="uid://dp07sl4gefcbx" path="res://scene/player.tscn" id="2_33cqm"]
 [ext_resource type="PackedScene" uid="uid://b8t1cn7xynt4j" path="res://scene/ground.tscn" id="3_33cqm"]
 [ext_resource type="PackedScene" uid="uid://rtnu2wdsdrhr" path="res://scene/obstaclespawner.tscn" id="3_xlg7c"]
+[ext_resource type="PackedScene" uid="uid://jfdoca5uf0g3" path="res://scene/hud.tscn" id="6_xlg7c"]
 
 [node name="Game" type="Node2D" unique_id=1755134169]
 script = ExtResource("1_p1ry8")
+
+[node name="HUD" parent="." unique_id=714178294 instance=ExtResource("6_xlg7c")]
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1803449053]
 position = Vector2(-0.99999905, 2.9999847)
@@ -17,7 +20,7 @@ centered = false
 metadata/_edit_lock_ = true
 
 [node name="obstaclespawner" parent="." unique_id=88509944 instance=ExtResource("3_xlg7c")]
-position = Vector2(700, 400)
+position = Vector2(685, 437)
 
 [node name="ground" parent="." unique_id=1307111645 instance=ExtResource("3_33cqm")]
 position = Vector2(-8, 713)
@@ -27,3 +30,4 @@ position = Vector2(76, 420)
 
 [connection signal="died" from="player" to="." method="_on_player_died"]
 [connection signal="game_started" from="player" to="." method="_on_player_game_started"]
+[connection signal="scored" from="player" to="." method="_on_player_scored"]

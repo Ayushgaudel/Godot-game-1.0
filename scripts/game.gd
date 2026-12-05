@@ -1,8 +1,19 @@
 extends Node2D
 @onready var obstaclespawner: Node2D = $obstaclespawner
 @onready var ground: StaticBody2D = $ground
+@onready var hud: CanvasLayer = $HUD
+
 
 var score := 0
+
+func _ready() -> void:
+	hud.set_score(score)
+
+
+
+
+
+
 func _on_player_game_started() -> void:
 	obstaclespawner.start()
 
@@ -14,4 +25,5 @@ func _on_player_died() -> void:
 
 
 func _on_player_scored() -> void:
-	pass # Replace with function body.
+	score += 1
+	hud.set_score(score)
