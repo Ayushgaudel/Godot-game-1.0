@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dapg072u5rgx3" path="res://Flappy Bird Assets/Background/Background3.png" id="1_dbls1"]
 [ext_resource type="PackedScene" uid="uid://dp07sl4gefcbx" path="res://scene/player.tscn" id="2_33cqm"]
+[ext_resource type="PackedScene" uid="uid://3ja0k20r73u5" path="res://scene/obstacle.tscn" id="2_xwcet"]
 [ext_resource type="PackedScene" uid="uid://b8t1cn7xynt4j" path="res://scene/ground.tscn" id="3_33cqm"]
 
 [node name="Game" type="Node2D" unique_id=1755134169]
@@ -11,6 +12,10 @@ position = Vector2(-0.99999905, 2.9999847)
 scale = Vector2(1.8984373, 3.3867185)
 texture = ExtResource("1_dbls1")
 centered = false
+metadata/_edit_lock_ = true
+
+[node name="obstacle" parent="." unique_id=536240694 instance=ExtResource("2_xwcet")]
+position = Vector2(370, 554)
 
 [node name="player" parent="." unique_id=1458590673 instance=ExtResource("2_33cqm")]
 position = Vector2(75, 418)

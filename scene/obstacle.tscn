@@ -1,3 +1,52 @@
 [gd_scene format=3 uid="uid://3ja0k20r73u5"]
 
+[ext_resource type="Script" uid="uid://f7wgs3xjv5do" path="res://scripts/obstacle.gd" id="1_nyukl"]
+[ext_resource type="Texture2D" uid="uid://dq1vy50pb0vfu" path="res://Flappy Bird Assets/Tiles/Style 4/PipeStyle4.png" id="2_25435"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wlb43"]
+size = Vector2(243, 3224.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8o6yl"]
+size = Vector2(242, 413)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wax55"]
+size = Vector2(20, 256)
+
 [node name="obstacle" type="CharacterBody2D" unique_id=536240694]
+script = ExtResource("1_nyukl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1287105014]
+disabled = true
+
+[node name="pipetop" type="Area2D" parent="." unique_id=603014590]
+
+[node name="Sprite2D" type="Sprite2D" parent="pipetop" unique_id=1166184050]
+position = Vector2(-3, -522.00006)
+scale = Vector2(1.8984687, 4.30275)
+texture = ExtResource("2_25435")
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pipetop" unique_id=2144291820]
+position = Vector2(-1, -1927)
+shape = SubResource("RectangleShape2D_wlb43")
+
+[node name="pipebottom" type="Area2D" parent="." unique_id=1581250267]
+
+[node name="Sprite2D" type="Sprite2D" parent="pipebottom" unique_id=1704317957]
+position = Vector2(-0.99999964, 167)
+scale = Vector2(1.8437501, 4.2220063)
+texture = ExtResource("2_25435")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pipebottom" unique_id=1602608568]
+position = Vector2(-4, 166.5)
+shape = SubResource("RectangleShape2D_8o6yl")
+
+[node name="scorearea" type="Area2D" parent="." unique_id=541675453]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="scorearea" unique_id=484020090]
+position = Vector2(88, -175)
+shape = SubResource("RectangleShape2D_wax55")
+
+[connection signal="body_entered" from="pipetop" to="." method="_on_pipe_body_entered"]
+[connection signal="body_entered" from="pipebottom" to="." method="_on_pipe_body_entered"]
+[connection signal="body_entered" from="scorearea" to="." method="_on_scorearea_body_entered"]
