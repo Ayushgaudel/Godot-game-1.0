@@ -3,10 +3,14 @@ extends Node2D
 
 var obstacle_scene: PackedScene = preload("res://scene/obstacle.tscn")
 
+var max_y_pos := 350.0
+var min_y_pos := 10.0
+
+
 func _on_spawntimer_timeout() -> void:
 	var obstacle = obstacle_scene.instantiate()
 	add_child(obstacle)
-	obstacle.position.y = randf_range(10.0, 350.0)
+	obstacle.position.y = randf_range(min_y_pos , max_y_pos )
 	
 	
 	

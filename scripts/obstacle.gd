@@ -13,15 +13,17 @@ func _physics_process(_delta: float) -> void:
 
 
 
-func _on_pipe_body_entered(body: Node2D) -> void:
-	pass
 
 
 func _on_pipebottom_body_entered(body: Node2D) -> void:
 	if body is Player:
-		print("Player touched the pipe")
+		body.die()
 
 
 func _on_scorearea_body_entered(body: Node2D) -> void:
 	if body is Player:
 		print("Player scored!")
+		
+		
+func stop() -> void:
+	speed = 0.0

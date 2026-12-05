@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://f7wgs3xjv5do" path="res://scripts/obstacle.gd" id="1_nyukl"]
 [ext_resource type="Texture2D" uid="uid://dq1vy50pb0vfu" path="res://Flappy Bird Assets/Tiles/Style 4/PipeStyle4.png" id="2_25435"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2qul3"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wlb43"]
 size = Vector2(161.25, 3221.625)
 
@@ -12,10 +14,11 @@ size = Vector2(166, 434.5)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wax55"]
 size = Vector2(20, 256)
 
-[node name="obstacle" type="CharacterBody2D" unique_id=536240694]
+[node name="obstacle" type="CharacterBody2D" unique_id=536240694 groups=["obstacles"]]
 script = ExtResource("1_nyukl")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1287105014]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1569636535]
+shape = SubResource("RectangleShape2D_2qul3")
 disabled = true
 
 [node name="pipetop" type="Area2D" parent="." unique_id=603014590]
@@ -44,9 +47,9 @@ shape = SubResource("RectangleShape2D_8o6yl")
 [node name="scorearea" type="Area2D" parent="." unique_id=541675453]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="scorearea" unique_id=484020090]
-position = Vector2(78, -194)
+position = Vector2(72, -195)
 shape = SubResource("RectangleShape2D_wax55")
 
 [connection signal="body_entered" from="pipetop" to="." method="_on_pipe_body_entered"]
-[connection signal="body_entered" from="pipebottom" to="." method="_on_pipe_body_entered"]
+[connection signal="body_entered" from="pipebottom" to="." method="_on_pipebottom_body_entered"]
 [connection signal="body_entered" from="scorearea" to="." method="_on_scorearea_body_entered"]
