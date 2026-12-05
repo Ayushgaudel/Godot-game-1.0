@@ -8,6 +8,7 @@ var score := 0
 
 func _ready() -> void:
 	hud.set_score(score)
+	hud.hide_start_message()
 
 
 
