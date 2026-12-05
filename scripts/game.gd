@@ -23,6 +23,8 @@ func _on_player_died() -> void:
 	obstaclespawner.stop()
 	ground.animation_player.pause()
 	get_tree().call_group("obstacles", "stop")
+	
+	hud.show_gameoverscreen(score, 123)
 
 
 func _on_player_scored() -> void:
