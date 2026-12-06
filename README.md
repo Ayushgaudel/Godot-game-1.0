@@ -26,3 +26,4 @@ best score then it shows as best score.
 
 ## Built with:
 This game was built with godot engine
+  ### This game was built with zero use of Ai.
