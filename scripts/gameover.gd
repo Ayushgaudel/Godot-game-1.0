@@ -9,5 +9,7 @@ func init_screen(score: int, best: int) -> void:
 	
 	
 
-func _on_retry_button_pressed() -> void:
-	get_tree().reload_current_screen()
+
+func _on_retrybutton_pressed() -> void:
+	get_tree().reload_current_scene()
+	

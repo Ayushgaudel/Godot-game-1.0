@@ -11,6 +11,10 @@ func _physics_process(_delta: float) -> void:
 	if global_position.x < -200.0:
 		queue_free()
 
+func _on_pipetop_body_entered(body: Node2D) -> void:
+	if body is Player:
+		body.die()
+
 
 
 

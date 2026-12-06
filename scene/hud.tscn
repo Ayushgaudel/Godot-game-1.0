@@ -41,3 +41,7 @@ texture = ExtResource("3_pvgpj")
 [node name="gameoverscreen" parent="." unique_id=1177832575 instance=ExtResource("4_nhyt6")]
 visible = false
 modulate = Color(1, 1, 1, 0)
+offset_left = 9.0
+offset_top = -125.0
+offset_right = 9.0
+offset_bottom = -125.0
