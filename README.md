@@ -17,8 +17,8 @@ best score then it shows as best score.
 
 ## Screenshot:
 
-
-<img width="1710" height="1112" alt="Screenshot 2026-12-06 at 2 01 21 PM" src="https://github.com/user-attachments/assets/1e81e1a1-8e16-4ae6-be89-9263056da58d" />
 <img width="1710" height="1112" alt="Screenshot 2026-12-06 at 2 00 33 PM" src="https://github.com/user-attachments/assets/edb76bd3-edbc-4075-82e7-6e713a857885" />
+<img width="1710" height="1112" alt="Screenshot 2026-12-06 at 2 01 21 PM" src="https://github.com/user-attachments/assets/1e81e1a1-8e16-4ae6-be89-9263056da58d" />
+
 <img width="1710" height="1112" alt="Screenshot 2026-12-06 at 2 00 29 PM" src="https://github.com/user-attachments/assets/37a311bc-f8cd-4f85-9af5-94985a6f55a1" />
 
