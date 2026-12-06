@@ -39,17 +39,16 @@ func _on_player_scored() -> void:
 	
 	
 func save_high_score() -> void:
-	var save_data = FileAccess.open(save_file_path, FileAccess.WRITE)
-	save_data.store_var(high_score)
-	save_data.close()
+	var config := ConfigFile.new()
+	config.set_value("game", "high_score", high_score)
+	config.save("user://flappy_save.cfg")
+	
+	
+	
 	
 func load_high_score() -> void:
-	if FileAccess.file_exists(save_file_path):
-		var save_data = FileAccess.open(save_file_path, FileAccess.READ)
-		if save_data == null:
-			return
-			
+	var config := ConfigFile.new()
+	if config.load("user://flappy_save.cfg") == OK:
+		high_score = int(config.get_value("game", "high_score",0)) 
 		
-		
-		high_score = save_data.get_var()
-		save_data.close()
+	
