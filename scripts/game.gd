@@ -14,7 +14,7 @@ func _ready() -> void:
 
 func _on_player_game_started() -> void:
 	obstaclespawner.start()
-	hud.hide_start_message()
+
 
 
 func _on_player_died() -> void:

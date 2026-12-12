@@ -54,13 +54,13 @@ func die() -> void:
 	if is_alive:
 		is_alive = false
 		died.emit()
-	else:
+	
 		hit.play()	
 		
 func score_point() -> void:
 	if is_alive:
 		scored.emit()
-	else:
+	
 		coin.play()	
 		
 func _on_area_2d_area_entered(area: Area2D) -> void:

@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://b8t1cn7xynt4j" path="res://scene/ground.tscn" id="3_33cqm"]
 [ext_resource type="PackedScene" uid="uid://rtnu2wdsdrhr" path="res://scene/obstaclespawner.tscn" id="3_xlg7c"]
 [ext_resource type="PackedScene" uid="uid://jfdoca5uf0g3" path="res://scene/hud.tscn" id="6_xlg7c"]
-[ext_resource type="FontFile" uid="uid://bffkpg7xj748j" path="res://flappy_assets/fonts/flappyfont.TTF" id="7_qpk70"]
+[ext_resource type="FontFile" uid="uid://bffkpg7xj748j" path="res://flappy_assets/fonts copy/flappyfont.TTF" id="7_qpk70"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_wlb43"]
 line_spacing = 6.0

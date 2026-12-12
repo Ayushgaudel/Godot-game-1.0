@@ -10,8 +10,7 @@ func _ready() -> void:
 
 
 
-func hide_start_message() -> void:
-	var tween: Tween = get_tree().create_tween()
+
 
 	
 	

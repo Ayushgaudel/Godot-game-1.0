@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bceoabs6m0slh"]
+
+[ext_resource type="AudioStream" uid="uid://bjydowjbaokuv" path="res://flappy_assets/audio/arabic music.mp3" id="1_jlyyb"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=341183158]
+stream = ExtResource("1_jlyyb")
+volume_db = -38.883
+pitch_scale = 2.19
+autoplay = true
