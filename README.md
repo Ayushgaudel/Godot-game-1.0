@@ -1,7 +1,7 @@
 ## Flappy bird:
 
 ## ABOUT:
-flappy bird game is a simple and playable game.It is very famous game, so i thought of making one with different obstacle and background.
+flappy bird game is a simple and playable game.It is very famous game, so i thought of making one with different obstacle and background, and different character.
 
 
 ## How to play:
@@ -10,20 +10,23 @@ press left mouse button. When you press left button in your mouse, the game star
 the left mouse button in order to fly and be aive. As long as you don"t hit the obstacle or ground you are alive and when you touch any of those you die. So,
 make sure you don"t touch one and die.
 
-As many times you pass a obstacle without touchig it , you score a point. There is a feature of highest/best score in this game, this means if you score
-your best in the game it gets saved and when you play and can't cut off your highest score then it displays as normal score and if you cut off your 
-best score then it shows as best score.
-
+To score point you have to collect coins, this game is very different from other games, this is very difficult to play because sometimes surviving is more important then collecting coins.
 
 ## Screenshot:
 
-<img width="1710" height="1112" alt="Screenshot 2026-12-06 at 2 00 33 PM" src="https://github.com/user-attachments/assets/edb76bd3-edbc-4075-82e7-6e713a857885" />
-<img width="1710" height="1112" alt="Screenshot 2026-12-06 at 2 01 21 PM" src="https://github.com/user-attachments/assets/1e81e1a1-8e16-4ae6-be89-9263056da58d" />
-
-<img width="1710" height="1112" alt="Screenshot 2026-12-06 at 2 00 29 PM" src="https://github.com/user-attachments/assets/37a311bc-f8cd-4f85-9af5-94985a6f55a1" />
+<img width="474" height="856" alt="Screenshot 2026-12-12 at 10 06 56 PM" src="https://github.com/user-attachments/assets/b3dfdca1-68d9-4326-8031-71550f0e1c48" />
 
 
+
+
+
+<img width="490" height="857" alt="Screenshot 2026-12-12 at 10 06 47 PM" src="https://github.com/user-attachments/assets/467dd53f-a0c6-48e2-81a7-2432bd907781" />
+
+## INSPIRATION:
+
+
+I was bored of playing flapping bird, so i added my bestfriends face as a character, and his sounds. I won't reveal here you have to play to get the wonderful and funny experience
 
 ## Built with:
 This game was built with godot engine
-  ### This game was built with zero use of Ai.
+ 
