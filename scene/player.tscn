@@ -1,107 +1,66 @@
 [gd_scene format=3 uid="uid://dp07sl4gefcbx"]
 
 [ext_resource type="Script" uid="uid://degg138ihmdo0" path="res://scripts/player.gd" id="1_hjaqi"]
-[ext_resource type="Texture2D" uid="uid://dohsy5fmxxsy8" path="res://flappy_assets/textures/bird.png" id="2_fvtld"]
-
-[sub_resource type="Animation" id="Animation_hjaqi"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Sprite2D:frame")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [1]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("Sprite2D:position")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(-2, -5)]
-}
-
-[sub_resource type="Animation" id="Animation_ct4mp"]
-resource_name = "flap"
-length = 0.4
-loop_mode = 1
-step = 0.1
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Sprite2D:frame")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3),
-"transitions": PackedFloat32Array(1, 1, 1, 1),
-"update": 1,
-"values": [2, 1, 0, 2]
-}
+[ext_resource type="Texture2D" uid="uid://d3667qm0pjjaq" path="res://flappy_assets/audio/amrit(2).png" id="2_hjaqi"]
+[ext_resource type="AudioStream" uid="uid://bwk3fsfkqbiae" path="res://flappy_assets/audio/amrit.wav" id="3_ct4mp"]
+[ext_resource type="AudioStream" uid="uid://eadf4ovllby3" path="res://flappy_assets/audio/amrit2.wav" id="4_s4jxa"]
 
 [sub_resource type="Animation" id="Animation_fvtld"]
+resource_name = "flap"
+
+[sub_resource type="Animation" id="Animation_hjaqi"]
 resource_name = "idle"
-length = 0.8
-loop_mode = 1
-step = 0.1
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Sprite2D:frame")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.70000005),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
-"update": 1,
-"values": [1, 2, 1, 0, 1, 2, 1, 0]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("Sprite2D:position")
-tracks/1/interp = 2
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.4),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [Vector2(0, -5), Vector2(0, 5)]
-}
 
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_ct4mp"]
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fvtld"]
 _data = {
-&"RESET": SubResource("Animation_hjaqi"),
-&"flap": SubResource("Animation_ct4mp"),
-&"idle": SubResource("Animation_fvtld")
+&"flap": SubResource("Animation_fvtld"),
+&"idle": SubResource("Animation_hjaqi")
 }
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_s4jxa"]
-radius = 26.0
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ll5lq"]
+radius = 25.985706
+height = 104.07544
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_17rxn"]
+radius = 31.115578
+height = 124.10084
 
 [node name="player" type="RigidBody2D" unique_id=1458590673]
 gravity_scale = 0.0
 script = ExtResource("1_hjaqi")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=49082072]
-libraries/ = SubResource("AnimationLibrary_ct4mp")
-autoplay = &"idle"
-
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1562769394]
 position = Vector2(-2, -5)
-texture = ExtResource("2_fvtld")
+rotation = -4.74555
+scale = Vector2(0.1, 0.071)
+texture = ExtResource("2_hjaqi")
 hframes = 3
 frame = 1
 
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=380294465]
+libraries/ = SubResource("AnimationLibrary_fvtld")
+
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1926209820]
-position = Vector2(0, 3)
-shape = SubResource("CircleShape2D_s4jxa")
+position = Vector2(1, -5)
+rotation = -4.74555
+scale = Vector2(0.5, 0.5)
+shape = SubResource("CapsuleShape2D_ll5lq")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1645182494]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D" unique_id=670616752]
+position = Vector2(-1.9999996, -4.000004)
+rotation = 1.5376352
+scale = Vector2(0.5, 0.5)
+shape = SubResource("CapsuleShape2D_17rxn")
+
+[node name="flapsound" type="AudioStreamPlayer2D" parent="." unique_id=1728361418]
+
+[node name="hit" type="AudioStreamPlayer2D" parent="." unique_id=618294843]
+z_index = 1
+stream = ExtResource("3_ct4mp")
+
+[node name="coin" type="AudioStreamPlayer2D" parent="." unique_id=332507716]
+stream = ExtResource("4_s4jxa")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

@@ -12,10 +12,6 @@ func _on_spawntimer_timeout() -> void:
 	add_child(obstacle)
 	obstacle.position.y = randf_range(min_y_pos , max_y_pos )
 	
-	
-	
-
-
 
 func start() -> void:
 	spawntimer.start()

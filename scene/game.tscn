@@ -6,6 +6,14 @@
 [ext_resource type="PackedScene" uid="uid://b8t1cn7xynt4j" path="res://scene/ground.tscn" id="3_33cqm"]
 [ext_resource type="PackedScene" uid="uid://rtnu2wdsdrhr" path="res://scene/obstaclespawner.tscn" id="3_xlg7c"]
 [ext_resource type="PackedScene" uid="uid://jfdoca5uf0g3" path="res://scene/hud.tscn" id="6_xlg7c"]
+[ext_resource type="FontFile" uid="uid://bffkpg7xj748j" path="res://flappy_assets/fonts/flappyfont.TTF" id="7_qpk70"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_wlb43"]
+line_spacing = 6.0
+font = ExtResource("7_qpk70")
+font_size = 50
+outline_size = 15
+outline_color = Color(0, 0, 0, 1)
 
 [node name="Game" type="Node2D" unique_id=1755134169]
 script = ExtResource("1_p1ry8")
@@ -23,10 +31,17 @@ metadata/_edit_lock_ = true
 position = Vector2(685, 437)
 
 [node name="ground" parent="." unique_id=1307111645 instance=ExtResource("3_33cqm")]
-position = Vector2(-8, 713)
+position = Vector2(-3, 795)
 
 [node name="player" parent="." unique_id=1458590673 instance=ExtResource("2_33cqm")]
 position = Vector2(76, 420)
+
+[node name="score" type="Label" parent="." unique_id=1607333425]
+unique_name_in_owner = true
+offset_right = 121.0
+offset_bottom = 73.0
+text = "COINS:"
+label_settings = SubResource("LabelSettings_wlb43")
 
 [connection signal="died" from="player" to="." method="_on_player_died"]
 [connection signal="game_started" from="player" to="." method="_on_player_game_started"]

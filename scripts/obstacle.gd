@@ -1,5 +1,11 @@
 extends CharacterBody2D
 var speed := -230
+@onready var coin = $coin
+
+func _ready() -> void:
+	coin.position.y += randf_range(-75, 60)
+	
+	
 func _physics_process(_delta: float) -> void:
 	
 	
