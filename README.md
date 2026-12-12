@@ -29,4 +29,10 @@ I was bored of playing flapping bird, so i added my bestfriends face as a charac
 
 ## Built with:
 This game was built with godot engine
+
+
+### AI DISCLOSER:
+AI was used on a very less time, i used Ai in someparts where i didn't understand what to do and
+my usage of ai is under 30% of the total work.
+I can surely say have used Ai staying under the rules.
  
